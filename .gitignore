@@ -1,0 +1,42 @@
+# Raw and generated data
+data/raw/
+data/processed/
+data/warehouse/
+data/exports/
+
+# DuckDB
+*.duckdb
+*.duckdb.wal
+
+# Temporary files
+duckdb_temp/
+*.tmp
+
+# Kaggle credentials and secrets
+kaggle.json
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Kaggle datasets
+*.csv
+
+# DuckDB files
+*.duckdb
+*.duckdb.wal
+
+# Temporary files
+duckdb_temp/
