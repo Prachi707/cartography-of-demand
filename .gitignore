@@ -1,14 +1,16 @@
+
 # Raw and generated data
 data/raw/
 data/processed/
 data/warehouse/
 data/exports/
+data/powerbi/*.parquet
+*.csv
+*.parquet
 
 # DuckDB
 *.duckdb
 *.duckdb.wal
-
-# Temporary files
 duckdb_temp/
 *.tmp
 
@@ -30,13 +32,3 @@ venv/
 # System files
 .DS_Store
 Thumbs.db
-
-# Kaggle datasets
-*.csv
-
-# DuckDB files
-*.duckdb
-*.duckdb.wal
-
-# Temporary files
-duckdb_temp/
